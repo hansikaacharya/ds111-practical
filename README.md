@@ -7,4 +7,4 @@ perform the following on github
 #push
 #pull
 #commit
-#merge
+#merge 
